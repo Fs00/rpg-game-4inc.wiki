@@ -1,1 +1,2 @@
-Welcome to the rpg-game-4inc wiki!
+Benvenuto nella wiki ufficiale del gioco, dove troverai la documentazione relativa al suo funzionamento.  
+Per cominciare, leggi [Informazioni di base sul gioco](https://github.com/Fs00/rpg-game-4inc/wiki/Informazioni-di-base-sul-gioco).
