@@ -1,3 +1,3 @@
 Il gioco è strutturato come un gioco di ruolo (RPG) a turni, in cui i personaggi combattono tra di loro. Uno dei due combattenti vince quando i punti vita _o i punti stamina (da confermare quest'ultimo punto)_ dell'altro raggiungono lo 0.  
-E' possibile scegliere tra 4 personaggi diversi: il Debole, il Soldato, il Mercenario e il Contadino. Per maggiori dettagli sulle differenze tra di loro, leggi ~~Differenze tra i personaggi~~ **(TBD)**.  
-Le statistiche dei personaggi sono 5: Punti Vita, Punti Stamina, Attacco, Difesa e Velocità. Per ulteriori dettagli, vedi ~~Le statistiche nel dettaglio~~ **(TBD)**.
+E' possibile scegliere tra 4 personaggi diversi: il Debole, il Soldato, il Mercenario e il Contadino. Per maggiori dettagli sulle differenze tra di loro, leggi [Differenze tra i personaggi](https://github.com/Fs00/rpg-game-4inc/wiki/Differenze-tra-i-personaggi).  
+Le statistiche dei personaggi sono 5: Punti Vita, Punti Stamina, Attacco, Difesa e Velocità. Per ulteriori dettagli, vedi [Le statistiche nel dettaglio](https://github.com/Fs00/rpg-game-4inc/wiki/Le-statistiche-nel-dettaglio).
