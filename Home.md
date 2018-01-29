@@ -1,2 +1,2 @@
-Benvenuto nella wiki ufficiale del gioco, dove troverai la documentazione relativa al suo funzionamento.  
+Benvenuto nella wiki ufficiale del gioco _Swords&Pitchforks_, dove troverai la documentazione relativa al suo funzionamento.  
 Per cominciare, leggi [Informazioni di base sul gioco](https://github.com/Fs00/rpg-game-4inc/wiki/Informazioni-di-base-sul-gioco).
